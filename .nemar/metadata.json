@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Audrey Bowden": {
+      "orcid": "0000-0002-5412-3976"
+    },
+    "Harmony Bickerton": {},
+    "Anupam Kumar": {},
+    "Francis Tsow": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/ag46p",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.ohx.2021.e00204",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001457",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001457",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS_openSource: breath-holding recordings from a do-it-yourself fNIRS headband",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "805 KB (3 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "A BIDS-formatted fNIRS dataset containing two breath-holding recordings acquired with an open-source, do-it-yourself fNIRS headband. The device uses a single 740/850 nm LED pair and four photodiode detectors at 5, 10, 23 and 28 mm separations. The recordings, about 9 minutes each at roughly 10 Hz, demonstrate the hardware and are not a study cohort. They have been converted to SNIRF from an OSF release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a 1x4 open-hardware headband (one LED pair at 740 and 850 nm, four silicon photodiode detectors placed collinearly) during a breath-holding task. Breath-hold periods are marked in events.tsv. The source CSV columns were written to SNIRF as continuous-wave amplitude without signal processing.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "breath holding"
+    },
+    {
+      "term": "open-source hardware"
+    },
+    {
+      "term": "wearable headband"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "e3cea0c31b8c7a865f17e72dcbcdab6f76d9f0e50b57df869506d34d34c3349f"
+}
