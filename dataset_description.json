@@ -1,0 +1,28 @@
+{
+  "Name": "fNIRS_openSource: breath-holding recordings from a do-it-yourself fNIRS headband",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Audrey Bowden",
+    "Harmony Bickerton",
+    "Anupam Kumar",
+    "Francis Tsow"
+  ],
+  "EthicsApprovals": [
+    "We have carried out our work in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) and Uniform Requirements for manuscripts submitted to Biomedical journals. This work was conducted under approval of IRB#192103 at Vanderbilt University. (Tsow et al. 2021, HardwareX, doi:10.1016/j.ohx.2021.e00204, 'Human and animal rights'; Europe PMC PMC8562714)"
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/ag46p/",
+    "https://doi.org/10.1016/j.ohx.2021.e00204"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/ag46p/",
+      "DOI": "10.17605/osf.io/ag46p",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the OSF release (doi:10.17605/OSF.IO/AG46P) and the associated paper (doi:10.1016/j.ohx.2021.e00204)."
+}

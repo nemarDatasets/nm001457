@@ -1,0 +1,13 @@
+{
+  "TaskName": "breathhold",
+  "SamplingFrequency": 9.61538,
+  "NIRSChannelCount": 8,
+  "NIRSSourceOptodeCount": 1,
+  "NIRSDetectorOptodeCount": 4,
+  "RecordingDuration": 528.582,
+  "RecordingType": "continuous",
+  "Manufacturer": "Bowden Biomedical Optics Laboratory",
+  "ManufacturersModelName": "BBOL Open-Source 1x4 fNIRS",
+  "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}

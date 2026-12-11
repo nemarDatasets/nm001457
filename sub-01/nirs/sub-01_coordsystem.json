@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Nominal collinear source-detector distances stated in the paper (source at 0; detectors at 5, 10, 23 and 28 mm along x); not stored in the data files and not measured scalp coordinates."
+}

@@ -1,0 +1,6 @@
+name	type	x	y	z
+S1	source	0.0	0.0	0.0
+D1	detector	5.0	0.0	0.0
+D2	detector	10.0	0.0	0.0
+D3	detector	23.0	0.0	0.0
+D4	detector	28.0	0.0	0.0
