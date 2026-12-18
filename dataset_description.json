@@ -24,5 +24,6 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the OSF release (doi:10.17605/OSF.IO/AG46P) and the associated paper (doi:10.1016/j.ohx.2021.e00204)."
+  "HowToAcknowledge": "Please cite the OSF release (doi:10.17605/OSF.IO/AG46P) and the associated paper (doi:10.1016/j.ohx.2021.e00204).",
+  "DatasetDOI": "10.82901/nemar.nm001457"
 }
