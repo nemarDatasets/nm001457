@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS_openSource: breath-holding recordings from a do-it-yourself fNIRS headband",
+  "description": "A BIDS-formatted fNIRS dataset of two breath-holding recordings, each about 9 minutes, acquired with an open-source, do-it-yourself fNIRS headband. The device has one 740/850 nm LED pair and four collinear photodiode detectors at 5, 10, 23 and 28 mm. The data are a hardware demonstration from the associated HardwareX paper, not a study cohort. They were converted from an OSF release to SNIRF.",
+  "methods_description": "Continuous-wave fNIRS recorded at about 9.7 Hz with a single 740/850 nm LED pair and four silicon photodiode detectors at 5, 10, 23 and 28 mm source-detector distances. Participants performed a breath-holding task, and breath-hold periods are marked in events.tsv. Source CSV columns were written to SNIRF as continuous-wave amplitude without signal processing.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Audrey Bowden": {
       "orcid": "0000-0002-5412-3976"
@@ -9,6 +14,26 @@
     "Anupam Kumar": {},
     "Francis Tsow": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "breath holding"
+    },
+    {
+      "term": "open-source hardware"
+    },
+    {
+      "term": "wearable"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/ag46p",
@@ -31,14 +56,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS_openSource: breath-holding recordings from a do-it-yourself fNIRS headband",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "805 KB (3 files)"
   ],
@@ -47,31 +69,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "A BIDS-formatted fNIRS dataset containing two breath-holding recordings acquired with an open-source, do-it-yourself fNIRS headband. The device uses a single 740/850 nm LED pair and four photodiode detectors at 5, 10, 23 and 28 mm separations. The recordings, about 9 minutes each at roughly 10 Hz, demonstrate the hardware and are not a study cohort. They have been converted to SNIRF from an OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a 1x4 open-hardware headband (one LED pair at 740 and 850 nm, four silicon photodiode detectors placed collinearly) during a breath-holding task. Breath-hold periods are marked in events.tsv. The source CSV columns were written to SNIRF as continuous-wave amplitude without signal processing.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "breath holding"
-    },
-    {
-      "term": "open-source hardware"
-    },
-    {
-      "term": "wearable headband"
-    },
-    {
-      "term": "SNIRF"
-    }
-  ],
-  "source_hash": "e3cea0c31b8c7a865f17e72dcbcdab6f76d9f0e50b57df869506d34d34c3349f"
+  "source_hash": "fb75f2ce3629fe5516118c36d1f1b02b7e4b7016e9645e0d1cd097b575b900a8"
 }
